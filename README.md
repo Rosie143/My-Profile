@@ -22,6 +22,14 @@ Currently sharpening my JavaScript and Node.js skills through hands-on learning 
 
 </div>
 
+## ☁ Contributions
+
+<div align="center">
+
+<img src="./assets/github-snake.svg" alt="Animated contribution snake showing GitHub contribution activity" width="100%" />
+
+</div>
+
 ## ❀ Current focus
 
 - Improving JavaScript and Node.js
