@@ -1,0 +1,79 @@
+name: Validate profile README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "assets/**"
+      - ".github/workflows/readme-check.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - ".github/workflows/readme-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: readme-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Validate local image references and alt text
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+          from urllib.parse import urlsplit
+
+          readme = Path("README.md")
+          if not readme.is_file():
+              print("README.md is missing.")
+              sys.exit(1)
+
+          text = readme.read_text(encoding="utf-8")
+          errors = []
+
+          html_images = re.findall(r"<img\b[^>]*>", text, flags=re.IGNORECASE)
+          for index, tag in enumerate(html_images, start=1):
+              src_match = re.search(r"""\bsrc\s*=\s*["']([^"']+)["']""", tag, flags=re.IGNORECASE)
+              alt_match = re.search(r"""\balt\s*=\s*["']([^"']*)["']""", tag, flags=re.IGNORECASE)
+              if not alt_match or not alt_match.group(1).strip():
+                  errors.append(f"HTML image {index} is missing descriptive alt text.")
+              if src_match:
+                  src = src_match.group(1).strip()
+                  parsed = urlsplit(src)
+                  if not parsed.scheme and not src.startswith("//"):
+                      target = (readme.parent / parsed.path).resolve()
+                      if not target.is_file():
+                          errors.append(f"HTML image target does not exist: {src}")
+
+          markdown_images = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", text)
+          for alt, destination in markdown_images:
+              destination = destination.strip().strip("<>")
+              parsed = urlsplit(destination)
+              if not alt.strip():
+                  errors.append(f"Markdown image is missing alt text: {destination}")
+              if not parsed.scheme and not destination.startswith("//"):
+                  target = (readme.parent / parsed.path).resolve()
+                  if not target.is_file():
+                      errors.append(f"Markdown image target does not exist: {destination}")
+
+          if errors:
+              print("\n".join(f"::error::{error}" for error in errors))
+              sys.exit(1)
+
+          print("README image references and alt text are valid.")
+          PY
