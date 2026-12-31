@@ -99,6 +99,9 @@ jobs:
                           errors.append("Profile banner SVG must include both a title and description.")
                       if not root.get("viewBox"):
                           errors.append("Profile banner SVG must define a viewBox.")
+                  if target.name == "github-snake.svg":
+                      if root.find("{http://www.w3.org/2000/svg}desc") is None:
+                          errors.append("Contribution snake SVG must include a description.")
               except (ET.ParseError, OSError) as exc:
                   errors.append(f"SVG file is invalid: {target.relative_to(readme.parent)} ({exc})")
 
