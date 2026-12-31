@@ -30,21 +30,23 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Validate local image references and alt text
+      - name: Validate local images, SVG files, and alt text
         run: |
           python3 - <<'PY'
           from pathlib import Path
           import re
           import sys
+          import xml.etree.ElementTree as ET
           from urllib.parse import urlsplit
 
           readme = Path("README.md")
           if not readme.is_file():
-              print("README.md is missing.")
+              print("::error::README.md is missing.")
               sys.exit(1)
 
           text = readme.read_text(encoding="utf-8")
           errors = []
+          local_images = set()
 
           html_images = re.findall(r"<img\b[^>]*>", text, flags=re.IGNORECASE)
           for index, tag in enumerate(html_images, start=1):
@@ -59,6 +61,8 @@ jobs:
                       target = (readme.parent / parsed.path).resolve()
                       if not target.is_file():
                           errors.append(f"HTML image target does not exist: {src}")
+                      else:
+                          local_images.add(target)
 
           markdown_images = re.findall(r"!\[([^\]]*)\]\(([^)]+)\)", text)
           for alt, destination in markdown_images:
@@ -70,10 +74,22 @@ jobs:
                   target = (readme.parent / parsed.path).resolve()
                   if not target.is_file():
                       errors.append(f"Markdown image target does not exist: {destination}")
+                  else:
+                      local_images.add(target)
+
+          for target in sorted(local_images):
+              if target.suffix.lower() != ".svg":
+                  continue
+              try:
+                  root = ET.parse(target).getroot()
+                  if root.tag.rsplit("}", 1)[-1].lower() != "svg":
+                      errors.append(f"SVG file has an unexpected root element: {target.relative_to(readme.parent)}")
+              except (ET.ParseError, OSError) as exc:
+                  errors.append(f"SVG file is invalid: {target.relative_to(readme.parent)} ({exc})")
 
           if errors:
               print("\n".join(f"::error::{error}" for error in errors))
               sys.exit(1)
 
-          print("README image references and alt text are valid.")
+          print("README image references, alt text, and referenced SVG files are valid.")
           PY
