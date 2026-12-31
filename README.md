@@ -28,6 +28,8 @@ Currently sharpening my JavaScript and Node.js skills through hands-on learning 
 
 <img src="./assets/github-snake.svg" alt="Animated contribution snake showing GitHub contribution activity" width="100%" />
 
+[![Contribution snake workflow](https://github.com/Rosie143/My-Profile/actions/workflows/contribution-snake.yml/badge.svg)](https://github.com/Rosie143/My-Profile/actions/workflows/contribution-snake.yml)
+
 </div>
 
 ## ❀ Current focus
