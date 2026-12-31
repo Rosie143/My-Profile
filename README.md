@@ -1,74 +1,66 @@
 <div align="center">
 
-# ROSIE
+# ROSIE143
 
-### Developer · Problem Solver · Lifelong Learner
+**Software Developer in Progress**
 
-*Turning curiosity into code, and ideas into useful things.*
+Building skills. Exploring ideas. Shipping better code.
 
 </div>
 
----
+<br />
 
-## 👋 A little about me
+## 01 / PROFILE
 
-I'm Rosie, a developer from India who enjoys exploring how software works and learning by building. I'm focused on strengthening my fundamentals, becoming a better problem solver, and developing the skills to create reliable applications.
+I'm Rosie — a developer from India interested in building useful software and understanding the engineering behind it.
+
+I learn by experimenting, solving problems, and improving what I build. Right now, I'm focused on JavaScript and the Node.js ecosystem.
+
+## 02 / CURRENTLY EXPLORING
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🧭 What I'm working on
+**Development**
 
-- Improving my JavaScript skills
-- Getting more comfortable with Node.js
-- Practising clean, readable code
-- Learning how to structure applications properly
+- JavaScript
+- Node.js
+- HTML & CSS
+- Git and GitHub
 
     </td>
     <td width="50%" valign="top">
 
-### 🔎 What interests me
+**Areas of interest**
 
-- Backend development
-- Developer tools and automation
+- Backend engineering
+- APIs and integrations
+- Automation
 - Performance and reliability
-- Open-source software
-- Building useful digital experiences
 
     </td>
   </tr>
 </table>
 
-## 🧰 Tech toolbox
+## 03 / WORK IN PROGRESS
 
-| Area | Technologies |
-|---|---|
-| Languages | JavaScript, HTML, CSS |
-| Runtime | Node.js |
-| Version control | Git |
-| Collaboration | GitHub |
+I'm building my foundation before publishing projects here. This space will grow with practical work, experiments, and projects that are ready to share — no filler projects or inflated claims.
 
-## 🌱 Learning mindset
+## 04 / NEXT MILESTONES
 
-I believe good development comes from consistent practice: understanding the fundamentals, building things, learning from mistakes, and improving the next iteration.
-
-I'm currently focused on growing my skills before adding projects to this profile. As I complete work worth sharing, I'll showcase it here with clear descriptions and useful documentation.
-
-## 🎯 Goals
-
-- [ ] Build and publish my first polished project
-- [ ] Improve my backend development skills
-- [ ] Learn more about APIs and databases
-- [ ] Contribute to open-source projects
-- [ ] Create software that solves real problems
+- [ ] Ship a complete, documented project
+- [ ] Build and integrate an API
+- [ ] Get hands-on with databases
+- [ ] Improve testing and debugging skills
+- [ ] Make my first open-source contribution
 
 ---
 
 <div align="center">
 
-### Thanks for stopping by.
+**Curious by default. Better with every build.**
 
-**Stay curious. Keep building. Get better every day.**
+<sub>Thanks for visiting my corner of GitHub.</sub>
 
 </div>
