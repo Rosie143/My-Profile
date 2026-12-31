@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" alt="Animated Rosie profile banner in a rose and plum palette" width="100%" />
 
-**Software Developer · JavaScript & Node.js**
+**Developer · JavaScript, TypeScript & Node.js**
 
 <sub>Create • Learn • Grow</sub>
 
@@ -14,7 +14,7 @@
 
 I'm Rosie, a developer from India interested in building useful software and understanding the engineering behind it.
 
-Currently sharpening my JavaScript and Node.js skills through hands-on learning and experimentation.
+Currently exploring JavaScript, TypeScript, and Node.js through hands-on learning, backend development, and practical experimentation.
 
 ## ✿ Core languages & runtime
 
