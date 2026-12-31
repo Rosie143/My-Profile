@@ -22,15 +22,6 @@ Currently sharpening my JavaScript and Node.js skills through hands-on learning 
 
 </div>
 
-## ☁ GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rosie143&show_icons=true&theme=transparent&bg_color=160F16&title_color=F0B4C6&icon_color=D989A3&text_color=E8D7DF&border_color=503342&rank_icon=github" alt="GitHub statistics" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rosie143&layout=compact&theme=transparent&bg_color=160F16&title_color=F0B4C6&text_color=E8D7DF&border_color=503342" alt="Most used languages" height="175" />
-
-</div>
-
 ## ❀ Current focus
 
 - Improving JavaScript and Node.js
