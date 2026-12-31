@@ -41,7 +41,15 @@ Currently sharpening my JavaScript and Node.js skills through hands-on learning 
 
 </div>
 
-## ☾ GitHub at a glance
+## ☾ A peek inside my terminal
+
+<div align="center">
+
+<img src="./assets/terminal-card.svg" alt="Rose-themed developer terminal card" width="100%" />
+
+</div>
+
+## ☁ GitHub at a glance
 
 <div align="center">
 
@@ -55,6 +63,14 @@ Currently sharpening my JavaScript and Node.js skills through hands-on learning 
 <br />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rosie143&bg_color=160F16&color=E8D7DF&line=D989A3&point=FFF4F6&area=true&area_color=6B3C52&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
+
+## 🐍 Contributions, in motion
+
+<div align="center">
+
+<img src="./assets/github-snake.svg" alt="Animated contribution snake" width="100%" />
 
 </div>
 
