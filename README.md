@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=E7A0B2&center=true&vCenter=true&width=620&lines=Software+Developer;JavaScript+%2F+Node.js;Create+%E2%80%A2+Learn+%E2%80%A2+Grow" alt="Animated typing introduction" />
 
+<img src="./assets/rosie-identity.svg" alt="Custom Rosie developer identity card in a dark plum and rose palette" width="100%" />
+
 <img src="https://komarev.com/ghpvc/?username=Rosie143&style=flat-square&color=D989A3&label=PROFILE+VIEWS" alt="Profile view counter" />
 
 </div>
