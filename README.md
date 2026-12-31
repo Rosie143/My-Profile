@@ -2,7 +2,9 @@
 
 <img src="./assets/profile-banner.svg" alt="Animated Rosie profile banner in a rose and plum palette" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=E7A0B2&center=true&vCenter=true&width=560&lines=Software+Developer;JavaScript+%2F+Node.js;Create+%E2%80%A2+Learn+%E2%80%A2+Grow" alt="Animated developer introduction" />
+**Software Developer · JavaScript & Node.js**
+
+<sub>Create • Learn • Grow</sub>
 
 </div>
 
