@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Rosie — Code with curiosity</title>
+  <desc id="banner-desc">An animated dark plum banner with rose accents and the words Develop, Create, Grow.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#160F16"/>
