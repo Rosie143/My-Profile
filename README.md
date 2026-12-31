@@ -1,66 +1,75 @@
 <div align="center">
 
-# ROSIE143
+<img src="./assets/profile-banner.svg" alt="Animated Rosie143 developer banner" width="100%" />
 
-**Software Developer in Progress**
+### Software Developer · India
 
-Building skills. Exploring ideas. Shipping better code.
+Building skills, exploring ideas, and turning curiosity into code.
 
 </div>
 
-<br />
-
-## 01 / PROFILE
-
-I'm Rosie — a developer from India interested in building useful software and understanding the engineering behind it.
-
-I learn by experimenting, solving problems, and improving what I build. Right now, I'm focused on JavaScript and the Node.js ecosystem.
-
-## 02 / CURRENTLY EXPLORING
+---
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-**Development**
+### ✦ About
 
-- JavaScript
-- Node.js
-- HTML & CSS
-- Git and GitHub
+I'm Rosie — a developer interested in building useful software and understanding the engineering behind it.
+
+Currently sharpening my JavaScript and Node.js skills through hands-on learning and experimentation.
 
     </td>
     <td width="50%" valign="top">
 
-**Areas of interest**
+### ✦ Into
 
-- Backend engineering
+- Backend development
 - APIs and integrations
-- Automation
+- Automation and tooling
 - Performance and reliability
+- Clean, maintainable code
 
     </td>
   </tr>
 </table>
 
-## 03 / WORK IN PROGRESS
+## ⚡ Tech stack
 
-I'm building my foundation before publishing projects here. This space will grow with practical work, experiments, and projects that are ready to share — no filler projects or inflated claims.
+<p>
+  <strong>Languages</strong><br />
+  JavaScript&nbsp; · &nbsp;HTML&nbsp; · &nbsp;CSS
+</p>
+<p>
+  <strong>Runtime &amp; workflow</strong><br />
+  Node.js&nbsp; · &nbsp;Git&nbsp; · &nbsp;GitHub
+</p>
 
-## 04 / NEXT MILESTONES
+## 🧪 Building my way up
+
+I'm growing this profile with practical work rather than placeholder projects. When a project is ready to share, this section will feature what it does, how it works, and what I learned building it.
+
+## 🎯 On my roadmap
 
 - [ ] Ship a complete, documented project
 - [ ] Build and integrate an API
 - [ ] Get hands-on with databases
-- [ ] Improve testing and debugging skills
-- [ ] Make my first open-source contribution
+- [ ] Add tests and improve debugging workflows
+- [ ] Make an open-source contribution
+
+<details>
+  <summary><strong>A little more about how I work</strong></summary>
+  <br />
+  I like understanding the why behind a solution, keeping code readable, and improving through iteration. My focus is on steady progress and building things that are genuinely useful.
+</details>
 
 ---
 
 <div align="center">
 
-**Curious by default. Better with every build.**
+**Stay curious. Build things. Keep getting better.**
 
-<sub>Thanks for visiting my corner of GitHub.</sub>
+<sub>Thanks for visiting.</sub>
 
 </div>
