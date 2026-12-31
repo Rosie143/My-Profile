@@ -60,6 +60,8 @@ jobs:
                   parsed = urlsplit(src)
                   if parsed.scheme in {"http", "https"}:
                       external_images.append(src)
+                      if parsed.scheme != "https":
+                          errors.append(f"External HTML image must use HTTPS: {src}")
                   if not parsed.scheme and not src.startswith("//"):
                       target = (readme.parent / parsed.path).resolve()
                       if not target.is_file():
@@ -73,6 +75,8 @@ jobs:
               parsed = urlsplit(destination)
               if parsed.scheme in {"http", "https"}:
                   external_images.append(destination)
+                  if parsed.scheme != "https":
+                      errors.append(f"External Markdown image must use HTTPS: {destination}")
               if not alt.strip():
                   errors.append(f"Markdown image is missing alt text: {destination}")
               if not parsed.scheme and not destination.startswith("//"):
