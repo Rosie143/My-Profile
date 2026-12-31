@@ -1,41 +1,74 @@
-# Hi, I'm Rosie
+<div align="center">
 
-### Software Developer · India
+# ROSIE
 
-I build practical software, explore modern technologies, and turn ideas into useful digital experiences. I value clean code, thoughtful design, and continuous improvement.
+### Developer · Problem Solver · Lifelong Learner
 
----
+*Turning curiosity into code, and ideas into useful things.*
 
-## About Me
-
-- Building projects and strengthening my software development skills.
-- Learning by solving practical problems and experimenting with new technologies.
-- Interested in performance, reliability, and maintainable software.
-- Exploring open-source development and collaboration.
-
-## Technologies & Tools
-
-**Languages:** JavaScript, HTML, CSS
-
-**Runtime & Tools:** Node.js, Git, GitHub
-
-## Featured Project
-
-### Synq — Discord Music Bot
-
-Developing a Discord music bot focused on delivering a fast, reliable, and high-quality music experience.
-
-- Uses Lavalink for music playback infrastructure.
-- Focuses on performance, stability, and a smooth user experience.
-- Built with a modular approach to support ongoing development.
-
-## Current Focus
-
-- Improving JavaScript and Node.js development.
-- Writing maintainable, well-structured code.
-- Building reliable applications and services.
-- Expanding my experience through hands-on projects.
+</div>
 
 ---
 
-<p align="center"><strong>Build with purpose. Learn continuously. Improve every day.</strong></p>
+## 👋 A little about me
+
+I'm Rosie, a developer from India who enjoys exploring how software works and learning by building. I'm focused on strengthening my fundamentals, becoming a better problem solver, and developing the skills to create reliable applications.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🧭 What I'm working on
+
+- Improving my JavaScript skills
+- Getting more comfortable with Node.js
+- Practising clean, readable code
+- Learning how to structure applications properly
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🔎 What interests me
+
+- Backend development
+- Developer tools and automation
+- Performance and reliability
+- Open-source software
+- Building useful digital experiences
+
+    </td>
+  </tr>
+</table>
+
+## 🧰 Tech toolbox
+
+| Area | Technologies |
+|---|---|
+| Languages | JavaScript, HTML, CSS |
+| Runtime | Node.js |
+| Version control | Git |
+| Collaboration | GitHub |
+
+## 🌱 Learning mindset
+
+I believe good development comes from consistent practice: understanding the fundamentals, building things, learning from mistakes, and improving the next iteration.
+
+I'm currently focused on growing my skills before adding projects to this profile. As I complete work worth sharing, I'll showcase it here with clear descriptions and useful documentation.
+
+## 🎯 Goals
+
+- [ ] Build and publish my first polished project
+- [ ] Improve my backend development skills
+- [ ] Learn more about APIs and databases
+- [ ] Contribute to open-source projects
+- [ ] Create software that solves real problems
+
+---
+
+<div align="center">
+
+### Thanks for stopping by.
+
+**Stay curious. Keep building. Get better every day.**
+
+</div>
