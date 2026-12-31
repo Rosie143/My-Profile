@@ -14,11 +14,11 @@ I'm Rosie, a developer from India interested in building useful software and und
 
 Currently sharpening my JavaScript and Node.js skills through hands-on learning and experimentation.
 
-## ✿ Toolkit
+## ✿ Languages & tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,git,github&theme=dark" alt="JavaScript, Node.js, HTML, CSS, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,nodejs,html,css,git,github&theme=dark" alt="JavaScript, TypeScript, Python, Kotlin, Node.js, HTML, CSS, Git and GitHub" />
 
 </div>
 
