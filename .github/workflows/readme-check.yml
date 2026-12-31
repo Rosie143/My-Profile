@@ -84,6 +84,12 @@ jobs:
                   root = ET.parse(target).getroot()
                   if root.tag.rsplit("}", 1)[-1].lower() != "svg":
                       errors.append(f"SVG file has an unexpected root element: {target.relative_to(readme.parent)}")
+                  if target.name == "profile-banner.svg":
+                      ns = {"svg": "http://www.w3.org/2000/svg"}
+                      if not root.find("svg:title", ns) or not root.find("svg:desc", ns):
+                          errors.append("Profile banner SVG must include both a title and description.")
+                      if not root.get("viewBox"):
+                          errors.append("Profile banner SVG must define a viewBox.")
               except (ET.ParseError, OSError) as exc:
                   errors.append(f"SVG file is invalid: {target.relative_to(readme.parent)} ({exc})")
 
