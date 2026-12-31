@@ -20,6 +20,12 @@ Currently exploring JavaScript, TypeScript, and Node.js through hands-on learnin
 
 <div align="center">
 
+<sub>Languages and tools I'm exploring as I grow my development skills.</sub>
+
+</div>
+
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,nodejs&theme=dark" alt="JavaScript, TypeScript, Python, Kotlin and Node.js" />
 
 </div>
